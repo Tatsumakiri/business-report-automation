@@ -1,0 +1,13 @@
+Order ID,Order Date,Customer ID,Region,Category,Product Name,Quantity,Unit Price,Amount,Payment Method,Status
+ORD-0001,2026-01-05,C001,Tokyo,Electronics,Keyboard,2,3000,6000,Credit Card,Completed
+ORD-0002,2026-01-07,C002,Osaka,Office Supplies,Notebook,5,500,2500,Cash,Completed
+ORD-0003,2026-01-10,C003,Nagoya,Electronics,Mouse,3,1500,4500,Credit Card,Completed
+ORD-0004,2026-01-15,C001,Tokyo,Furniture,Office Chair,1,12000,12000,Bank Transfer,Completed
+ORD-0005,2026-02-03,C004,Fukuoka,Office Supplies,Pen Set,10,300,3000,Cash,Completed
+ORD-0006,2026-02-08,C002,Osaka,Electronics,Monitor,1,25000,25000,Credit Card,Completed
+ORD-0007,2026-02-11,C005,Sapporo,Furniture,Desk,1,18000,18000,Bank Transfer,Completed
+ORD-0008,2026-02-18,C003,Nagoya,Electronics,USB Cable,4,800,3200,Credit Card,Completed
+ORD-0009,2026-03-02,C006,Tokyo,Office Supplies,File Folder,8,400,3200,Cash,Completed
+ORD-0010,2026-03-05,C004,Fukuoka,Electronics,Webcam,2,5000,10000,Credit Card,Completed
+ORD-0011,2026-03-12,C001,Tokyo,Furniture,Bookshelf,1,15000,15000,Bank Transfer,Completed
+ORD-0012,2026-03-20,C005,Sapporo,Office Supplies,Copy Paper,6,700,4200,Cash,Completed
